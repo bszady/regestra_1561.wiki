@@ -18,7 +18,7 @@ B - Regestrum contributionis duplae in totum clerum decretae pro serenissimo pri
 * Bibliografia  
 ## Edycja tradycyjna pełnotekstowa
 Edycja tradycyjna pełnotekstowa składa się z:
-* Tekstu głównego z aparatem krytycznym
+* [Tekstu głównego z aparatem krytycznym](https://github.com/bszady/regestra_1561/raw/main/edition_doc/spisy_1561_szady_edycja_final.docx)
 * Indeksu osób
 * Indeksu miejscowości
 ## Edycja cyfrowa pełnotekstowa (XML-TEI)
