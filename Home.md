@@ -10,7 +10,7 @@ A - Regestrum contributionis duplae in totum clerum pro serenissimo principe dom
 
 B - Regestrum contributionis duplae in totum clerum decretae pro serenissimo principe domino domino Sigismundo Augusto rege Poloniae anno Domini millesimo quingentesimo sexagesimo primo in synodo provinciali Varssouiensi, cuius contributionis exactor deputatus venerabilis dominus Michael Skzetussewski canonicus Posnaniensis, Archiwum Główne Akt Dawnych, Archiwum Skarbu Koronnego, sygn. 1/7/0/3/91, k. 1-78.  
 
-## [Artykuł naukowy](https://github.com/bszady/regestra_1561/blob/main/spisy_1561_szady_2024.docx)
+## [Artykuł naukowy](https://github.com/bszady/regestra_1561/blob/main/article/spisy_1561_szady_2024.docx)
 Artykuł naukowy przedłożony do czasopisma "Studia Źródłoznawcze" składa się z następujących części:
 
 Uwagi wstępne
