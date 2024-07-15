@@ -23,8 +23,8 @@ Edycja tradycyjna pełnotekstowa składa się z:
 * Indeksu miejscowości
 ## Edycja cyfrowa pełnotekstowa 
 Edycja cyfrowa pełnotekstowa składa się z:
-* Aplikacji internetowej TEI-Publisher, która zawiera skany rękopisów oraz tekst główny wraz z odsyłaczami do osób, miejsc i instytucji
-* Bazy danych Wikibase zawierającej informacje na temat osób, miejsc oraz instytucji wymienionych w obu rejestrach
+* [Aplikacji internetowej TEI-Publisher](https://exist.lhdb.kul.pl/exist/apps/1561/index.html), która zawiera skany rękopisów oraz tekst główny wraz z odsyłaczami do osób, miejsc i instytucji
+* [Bazy danych Wikibase](https://wiki.kul.pl/wiki) zawierającej informacje na temat osób, miejsc oraz instytucji wymienionych w obu rejestrach
 Edycja cyfrowa bazodanowa (SQL)
 Edycja cyfrowa bazodanowa składa się z:
 
