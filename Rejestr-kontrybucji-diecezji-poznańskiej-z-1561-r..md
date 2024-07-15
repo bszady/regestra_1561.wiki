@@ -18,10 +18,9 @@ B - Regestrum contributionis duplae in totum clerum decretae pro serenissimo pri
 * Bibliografia  
 ## Edycja tradycyjna pełnotekstowa
 Edycja tradycyjna pełnotekstowa składa się z:
-
-Tekstu głównego z aparatem krytycznym
-Indeksu osób
-Indeksu miejscowości
+* Tekstu głównego z aparatem krytycznym
+* Indeksu osób
+* Indeksu miejscowości
 Edycja cyfrowa pełnotekstowa (XML-TEI)
 Edycja cyfrowa pełnotekstowa składa się z:
 
