@@ -5,9 +5,12 @@
 # Rejestr kontrybucji diecezji poznańskiej z 1561 r.
 ## Informacja wstępna
 Strona zawiera informację o danych badawczych do edycji dwóch kopii rejestru kontrybucji z wielkopolskiej części diecezji poznańskiej z 1561 r. przechowywanych w Archiwum Głównym Akt Dawnych w Warszawie:  
+
 A - Regestrum contributionis duplae in totum clerum pro serenissimo principe domino domino Sigismundo Augusto rege Poloniae anno Domini millesimo quingentesimo sexagesimo primo in synodo provinciali Varssouiensi decretae, cuius contributionis exactor deputatus venerabilis dominus Michael Skrzethussewsky canonicus Posnaniensis, Archiwum Główne Akt Dawnych, Archiwum Skarbu Koronnego, sygn. 1/7/0/3/3, k. 318-347.  
+
 B - Regestrum contributionis duplae in totum clerum decretae pro serenissimo principe domino domino Sigismundo Augusto rege Poloniae anno Domini millesimo quingentesimo sexagesimo primo in synodo provinciali Varssouiensi, cuius contributionis exactor deputatus venerabilis dominus Michael Skzetussewski canonicus Posnaniensis, Archiwum Główne Akt Dawnych, Archiwum Skarbu Koronnego, sygn. 1/7/0/3/91, k. 1-78.  
 
+## Artykuł naukowy
 [Artykuł naukowy](https://github.com/bszady/regestra_1561/blob/main/spisy_1561_szady_2024.docx)
  przedłożony do czasopisma "Studia Źródłoznawcze" składa się z następujących części:
 
