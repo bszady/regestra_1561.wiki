@@ -2,7 +2,6 @@
   <img width="25%" height="25%" src="https://github.com/bszady/regestra_1561/blob/main/images/image_1.jpg">
 </p>
 
-# Rejestr kontrybucji diecezji poznańskiej z 1561 r.
 ## Informacja wstępna
 Strona zawiera informację o danych badawczych do edycji dwóch kopii rejestru kontrybucji z wielkopolskiej części diecezji poznańskiej z 1561 r. przechowywanych w Archiwum Głównym Akt Dawnych w Warszawie:  
 
