@@ -21,11 +21,10 @@ Edycja tradycyjna pełnotekstowa składa się z:
 * Tekstu głównego z aparatem krytycznym
 * Indeksu osób
 * Indeksu miejscowości
-Edycja cyfrowa pełnotekstowa (XML-TEI)
+## Edycja cyfrowa pełnotekstowa 
 Edycja cyfrowa pełnotekstowa składa się z:
-
-Aplikacji internetowej TEI-Publisher, która zawiera skany rękopisów oraz tekst główny wraz z odsyłaczami do osób, miejsc i instytucji
-Bazy danych zawierającej informacje na temat osób, miejsc oraz instytucji wymienionych w obu rejestrach
+* Aplikacji internetowej TEI-Publisher, która zawiera skany rękopisów oraz tekst główny wraz z odsyłaczami do osób, miejsc i instytucji
+* Bazy danych Wikibase zawierającej informacje na temat osób, miejsc oraz instytucji wymienionych w obu rejestrach
 Edycja cyfrowa bazodanowa (SQL)
 Edycja cyfrowa bazodanowa składa się z:
 
