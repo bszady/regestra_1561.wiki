@@ -23,9 +23,9 @@ Edycja tradycyjna pełnotekstowa składa się z:
 * Indeksu miejscowości
 ## Edycja cyfrowa pełnotekstowa (XML-TEI)
 Edycja cyfrowa pełnotekstowa składa się z:
-* [Aplikacji internetowej TEI-Publisher](https://exist.lhdb.kul.pl/exist/apps/1561/index.html), która zawiera skany rękopisów oraz tekst główny wraz z odsyłaczami do osób, miejsc i instytucji
+* [Aplikacji internetowej TEI-Publisher](https://geo-ecclesiae.kul.pl/apps/regestra-1561-tei), która zawiera skany rękopisów oraz tekst główny wraz z odsyłaczami do osób, miejsc i instytucji
 * [Bazy danych Wikibase](https://wiki.kul.pl/wiki) zawierającej informacje na temat osób, miejsc oraz instytucji wymienionych w obu rejestrach  
 ## Edycja cyfrowa bazodanowa (SQL)
 Edycja cyfrowa bazodanowa składa się z:
-* [Aplikacji internetowej INDXR](https://atlas.ihpan.edu.pl/indxr/app/i3_91_pub/index.php), która zawiera skany rękopisów oraz dane na temat osób, miejsc i instytucji wymienionych w obu rejestrach
+* [Aplikacji internetowej INDXR](https://geo-ecclesiae.kul.pl/apps/regestra-1561-indxr), która zawiera skany rękopisów oraz dane na temat osób, miejsc i instytucji wymienionych w obu rejestrach
 * Plików z danymi do pobrania.
